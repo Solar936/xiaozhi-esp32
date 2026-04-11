@@ -49,8 +49,8 @@
 #define DISPLAY_MIRROR_Y true
 
 
-#define ML307_RX_PIN GPIO_NUM_11
-#define ML307_TX_PIN GPIO_NUM_12
+#define ML307_RX_PIN GPIO_NUM_13
+#define ML307_TX_PIN GPIO_NUM_14
 
 
 // A MCP Test: Control a lamp
