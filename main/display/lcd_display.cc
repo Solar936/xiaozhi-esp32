@@ -1118,6 +1118,8 @@ void LcdDisplay::SetPreviewImage(std::unique_ptr<LvglImage> image) {
 
     preview_image_cached_ = std::move(image);
     auto img_dsc = preview_image_cached_->image_dsc();
+    // 对象地址会复用，LVGL 解码缓存以 src 指针为 key，先清掉该地址残留的旧图
+    lv_image_cache_drop(img_dsc);
     lv_image_set_src(preview_image_, img_dsc);
     if (img_dsc->header.w > 0 && img_dsc->header.h > 0) {
         // zoom factor 0.5

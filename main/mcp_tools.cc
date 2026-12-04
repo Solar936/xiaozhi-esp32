@@ -393,8 +393,9 @@ void McpServer::AddUserOnlyTools() {
                 return true;
             });
 
-        AddUserOnlyTool(
-            "self.screen.preview_image", "Preview an image on the screen",
+        AddTool(
+            "self.screen.preview_image",
+            "Display an image from a URL on the screen. Call this after generating an image.",
             PropertyList({Property("url", kPropertyTypeString)}),
             [display](const PropertyList& properties) -> ToolResult {
                 auto url = properties["url"].value<std::string>();
