@@ -1,0 +1,10 @@
+{
+    "type": "xinghuo-s3-mini",
+    "target": "esp32s3",
+    "builds": [
+        {
+            "name": "xinghuo-s3-mini",
+            "sdkconfig_append": []
+        }
+    ]
+}
